@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GERMAN CARS & LIVE SPORTS | Emmanu Brown</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0a0a0a;color:white}
+header{position:sticky;top:0;background:#000;padding:15px;display:flex;justify-content:space-between;align-items:center;z-index:100;border-bottom:2px solid #e10600}
+.logo{font-weight:900;font-size:22px}.logo span{color:#e10600}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold;font-size:14px}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1200&q=80');background-size:cover;background-position:center;padding:70px 20px;text-align:center}
+.hero h1{font-size:42px}.hero h1 span{color:#e10600}
+.hero p{margin:15px 0;color:#ddd}
+.btn{background:#e10600;color:white;padding:12px 25px;border-radius:25px;text-decoration:none;display:inline-block;font-weight:bold}
+.section{padding:30px 15px;max-width:1100px;margin:auto}
+.section h2{font-size:26px;margin-bottom:5px;border-left:5px solid #e10600;padding-left:10px}
+.sub{color:#aaa;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}nav{display:none}}
+.card{background:#1a1a1a;border-radius:15px;overflow:hidden;border:1px solid #333}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:15px}
+.card-body h3{font-size:19px}
+.badge{background:#e10600;padding:3px 8px;border-radius:10px;font-size:11px}
+.specs{margin:10px 0;font-size:13px;color:#ccc;line-height:1.6}
+.specs b{color:white}
+.price{color:#00ff88;font-weight:bold;font-size:18px}
+.live-box{background:#111;border:1px solid #333;border-radius:15px;padding:15px;margin-bottom:15px}
+.match{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #222}
+.match:last-child{border:none}
+.team{flex:1}.score{font-weight:900;font-size:20px;background:#e10600;padding:5px 12px;border-radius:8px}
+.status{font-size:12px;color:#00ff88;text-align:center;width:70px}
+.league-title{color:#e10600;font-weight:bold;margin:20px 0 10px}
+footer{text-align:center;padding:30px;color:#777}
+.loading{color:#aaa;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">GERMAN<span>CARS</span> 🇩🇪</div>
+<nav><a href="#cars">Cars</a><a href="#live">Live Sports</a><a href="#f1">F1</a></nav>
+</header>
+
+<div class="hero">
+<h1>GERMAN POWER.<br><span>LIVE SPORTS.</span></h1>
+<p>Real specs. Real cars. Real live scores. No fake results.</p>
+<a class="btn" href="#live">🔴 SEE LIVE NOW</a>
+</div>
+
+<div class="section" id="cars">
+<h2>🇩🇪 German Cars - Full Specs</h2>
+<p class="sub">Tap a car - these are real factory specs</p>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80">
+<div class="card-body"><span class="badge">BMW M</span><h3>BMW M4 Competition</h3>
+<div class="specs"><b>Engine:</b> 3.0L Twin-Turbo Inline-6<br><b>Power:</b> 530 HP<br><b>0-100:</b> 3.5 sec<br><b>Top Speed:</b> 290 km/h<br><b>Torque:</b> 650 Nm<br><b>Gearbox:</b> 8-Speed M Steptronic<br><b>Drive:</b> AWD M xDrive<br><b>Why M Drive:</b> M Mode lets you change engine, steering & suspension - Comfort to Sport Plus in one button.</div>
+<div class="price">From $89,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800&q=80">
+<div class="card-body"><span class="badge">BMW M</span><h3>BMW M3 Touring</h3>
+<div class="specs"><b>Engine:</b> 3.0L Twin-Turbo Inline-6<br><b>Power:</b> 510 HP<br><b>0-100:</b> 3.6 sec<br><b>Top Speed:</b> 280 km/h<br><b>Torque:</b> 650 Nm<br><b>Body:</b> Wagon / Estate<br><b>Best For:</b> Family + Race car in one</div>
+<div class="price">From $92,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80">
+<div class="card-body"><span class="badge">MERCEDES-AMG</span><h3>Mercedes-AMG GT 63</h3>
+<div class="specs"><b>Engine:</b> 4.0L V8 Biturbo<br><b>Power:</b> 639 HP<br><b>0-100:</b> 3.1 sec<br><b>Top Speed:</b> 315 km/h<br><b>Torque:</b> 900 Nm<br><b>Sound:</b> Best V8 sound in Germany<br><b>AMG Drive:</b> Race mode, Drift mode, Launch control</div>
+<div class="price">From $175,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80">
+<div class="card-body"><span class="badge">MERCEDES-AMG</span><h3>Mercedes-AMG C63 S</h3>
+<div class="specs"><b>Engine:</b> 2.0L Turbo + Electric Hybrid<br><b>Power:</b> 680 HP Combined<br><b>0-100:</b> 3.4 sec<br><b>Top Speed:</b> 280 km/h<br><b>Torque:</b> 1020 Nm<br><b>Tech:</b> F1 Hybrid Tech</div>
+<div class="price">From $95,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=800&q=80">
+<div class="card-body"><span class="badge">AUDI SPORT</span><h3>Audi RS6 Avant</h3>
+<div class="specs"><b>Engine:</b> 4.0L V8 Twin-Turbo<br><b>Power:</b> 630 HP<br><b>0-100:</b> 3.3 sec<br><b>Top Speed:</b> 305 km/h<br><b>Torque:</b> 850 Nm<br><b>Quattro:</b> All-Wheel Drive<br><b>Why People Love It:</b> Fastest wagon in the world, family car that beats supercars</div>
+<div class="price">From $118,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80">
+<div class="card-body"><span class="badge">PORSCHE</span><h3>Porsche 911 Carrera S</h3>
+<div class="specs"><b>Engine:</b> 3.0L Twin-Turbo Flat-6<br><b>Power:</b> 450 HP<br><b>0-100:</b> 3.3 sec<br><b>Top Speed:</b> 330 km/h<br><b>Torque:</b> 530 Nm<br><b>Legend:</b> 60 years of 911, still king<br><b>Sport Chrono:</b> Launch + Sport Plus mode</div>
+<div class="price">From $135,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=80">
+<div class="card-body"><span class="badge">BMW M</span><h3>BMW M5 Competition</h3>
+<div class="specs"><b>Engine:</b> 4.4L V8 Twin-Turbo<br><b>Power:</b> 625 HP<br><b>0-100:</b> 3.1 sec<br><b>Top Speed:</b> 305 km/h<br><b>Torque:</b> 750 Nm<br><b>M Drive:</b> 2WD mode = pure rear-wheel drift machine</div>
+<div class="price">From $112,000</div></div></div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80">
+<div class="card-body"><span class="badge">AUDI SPORT</span><h3>Audi RS7 Sportback</h3>
+<div class="specs"><b>Engine:</b> 4.0L V8 Twin-Turbo<br><b>Power:</b> 630 HP<br><b>0-100:</b> 3.4 sec<br><b>Top Speed:</b> 305 km/h<br><b>Torque:</b> 850 Nm<br><b>Look:</b> Most beautiful Audi ever</div>
+<div class="price">From $121,000</div></div></div>
+
+</div>
+</div>
+
+<div class="section" id="live">
+<h2>🔴 LIVE SPORTS - REAL SCORES</h2>
+<p class="sub">Live from ESPN • Updates every 60 seconds • <span id="updated">Loading...</span></p>
+
+<div class="league-title">🇩🇪 BUNDESLIGA - GERMANY</div>
+<div class="live-box" id="bundesliga"><div class="loading">Loading Bundesliga live...</div></div>
+
+<div class="league-title">🏴󐁧󐁢󐁥󐁮󐁧󐁿 PREMIER LEAGUE - ENGLAND</div>
+<div class="live-box" id="epl"><div class="loading">Loading Premier League...</div></div>
+
+<div class="league-title">🇪🇸 LA LIGA - SPAIN</div>
+<div class="live-box" id="laliga"><div class="loading">Loading La Liga...</div></div>
+
+<div class="league-title">🏆 CHAMPIONS LEAGUE</div>
+<div class="live-box" id="ucl"><div class="loading">Loading UCL...</div></div>
+
+<div class="league-title">🏀 NBA - BASKETBALL</div>
+<div class="live-box" id="nba"><div class="loading">Loading NBA...</div></div>
+
+<div class="league-title">🏈 NFL - AMERICAN FOOTBALL</div>
+<div class="live-box" id="nfl"><div class="loading">Loading NFL...</div></div>
+</div>
+
+<div class="section" id="f1">
+<h2>🏎️ F1 - GERMAN TEAMS</h2>
+<p class="sub">Mercedes-AMG F1 • Audi coming 2026 • Porsche history</p>
+<div class="live-box">
+<b>Mercedes-AMG Petronas F1</b><br>Engine: Mercedes-AMG F1 M15 • Power: ~1020 HP • Top Speed: 352 km/h<br><br>
+<b>Next Race:</b> Check live timing on F1.com - F1 API needs key, so we link you direct.<br><br>
+<a class="btn" href="https://www.formula1.com/en/racing/2026" target="_blank">See F1 Live Timing →</a>
+</div>
+</div>
+
+<footer>Built by Emmanu Brown • German Cars & Live Sports • Data: ESPN Live API</footer>
+
+<script>
+async function loadSoccer(id, league){
+  try{
+    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${league}/scoreboard`);
+    const d = await r.json();
+    if(!d.events || d.events.length===0){ document.getElementById(id).innerHTML='<p>No games today. Check back on matchday.</p>'; return; }
+    document.getElementById(id).innerHTML = d.events.slice(0,6).map(e=>{
+      const c=e.competitions[0]; const h=c.competitors.find(x=>x.homeAway==='home'); const a=c.competitors.find(x=>x.homeAway==='away');
+      const st = e.status.type.state==='in' ? '● LIVE '+ (e.status.displayClock||'') : e.status.type.state==='pre' ? e.status.displayClock||'UPCOMING' : 'FULL TIME';
+      return `<div class="match"><div class="team">${h.team.shortDisplayName}</div><div class="score">${h.score||0} - ${a.score||0}</div><div class="team" style="text-align:right">${a.team.shortDisplayName}</div><div class="status">${st}</div></div>`;
+    }).join('');
+  }catch(e){ document.getElementById(id).innerHTML='<p>Live feed busy - refresh page.</p>'; }
+}
+async function loadUS(id, sport, league){
+  try{
+    const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/${sport}/${league}/scoreboard`);
+    const d = await r.json();
+    if(!d.events || d.events.length===0){ document.getElementById(id).innerHTML='<p>No games today.</p>'; return; }
+    document.getElementById(id).innerHTML = d.events.slice
